@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f3f5f7;
+  color: #242424;
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+nav a {
+  color: #242424;
+  font-weight: bold;
+}
+.stavba {
+  /* Barva iz celice B15 v Excelovi predlogi. */
+  color: #1F4E79;
+  background-color: white;
+  border: 2px solid currentColor;
+  border-radius: 8px;
+  padding: 24px;
+}
+.stavba img {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  border-radius: 4px;
+}
+.lokacija {
+  border-bottom: 1px solid currentColor;
+  margin-bottom: 16px;
+}
+.vir {
+  font-size: 0.85rem;
+}
